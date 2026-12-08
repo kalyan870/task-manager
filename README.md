@@ -3,6 +3,8 @@
 TaskFlow is a React task dashboard with Clerk sign-in, an Express API, owner-scoped Neon PostgreSQL persistence, and private Socket.IO updates.
 **Live link:** [https://task-manager-five-virid-60.vercel.app](https://task-manager-five-virid-60.vercel.app)
 
+> **Deployment status (checked 8 Dec 2026):** The Vercel page is reachable, but sign-in is unavailable because the connected Vercel project currently has no environment variables. Configure the Clerk client/server values and Neon `DATABASE_URL` listed below before presenting the link as a working demo. No authentication bypass or demo credentials are included.
+
 ## Architecture
 
 ![task-manager architecture map](docs/images/task-manager-architecture.png)
