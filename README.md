@@ -1,5 +1,7 @@
 # Task Manager
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ftask-manager-181717?style=flat-square&logo=github)](https://github.com/kalyan870/task-manager) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/task-manager) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://task-manager-five-virid-60.vercel.app)
+
 TaskFlow is a React task dashboard with Clerk sign-in, an Express API, owner-scoped Neon PostgreSQL persistence, and private Socket.IO updates.
 **Live link:** [https://task-manager-five-virid-60.vercel.app](https://task-manager-five-virid-60.vercel.app)
 
