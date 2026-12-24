@@ -7,6 +7,12 @@ TaskFlow is a React task dashboard with Clerk sign-in, an Express API, owner-sco
 
 > **Deployment status (checked 8 Dec 2026):** The Vercel page is reachable, but sign-in is unavailable because the connected Vercel project currently has no environment variables. Configure the Clerk client/server values and Neon `DATABASE_URL` listed below before presenting the link as a working demo. No authentication bypass or demo credentials are included.
 
+## Live preview
+
+![Live screenshot of Task Manager](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://task-manager-five-virid-60.vercel.app)
+
 ## Architecture
 
 ![task-manager architecture map](docs/images/task-manager-architecture.png)
