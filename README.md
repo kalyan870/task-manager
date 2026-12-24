@@ -1,15 +1,15 @@
-# Task Manager
+# TaskFlow — Full-Stack Task Manager
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ftask-manager-181717?style=flat-square&logo=github)](https://github.com/kalyan870/task-manager) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/task-manager) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://task-manager-five-virid-60.vercel.app)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ftask-manager-181717?style=flat-square&logo=github)](https://github.com/kalyan870/task-manager) [![Primary language](https://img.shields.io/badge/Primary%20language-JavaScript-2563eb?style=flat-square)](https://github.com/kalyan870/task-manager) [![Hosted preview](https://img.shields.io/badge/Deployment-Setup%20required-f0b45d?style=flat-square)](https://task-manager-five-virid-60.vercel.app)
 
 TaskFlow is a React task dashboard with Clerk sign-in, an Express API, owner-scoped Neon PostgreSQL persistence, and private Socket.IO updates.
 **Live link:** [https://task-manager-five-virid-60.vercel.app](https://task-manager-five-virid-60.vercel.app)
 
-> **Deployment status (checked 8 Dec 2026):** The Vercel page is reachable, but sign-in is unavailable because the connected Vercel project currently has no environment variables. Configure the Clerk client/server values and Neon `DATABASE_URL` listed below before presenting the link as a working demo. No authentication bypass or demo credentials are included.
+> **Deployment status (checked 24 Dec 2026):** The public Vercel page currently reports that `VITE_CLERK_PUBLISHABLE_KEY` is missing. Sign-in and task data are unavailable until the owner configures Clerk and Neon in the deployment. The screenshot above records this setup state; it is not a working product preview. No authentication bypass or demo credentials are included.
 
 ## Live preview
 
-![Live screenshot of Task Manager](docs/screenshots/live-preview.png)
+![Live deployment status for TaskFlow — Clerk configuration is missing](docs/screenshots/live-preview.png)
 
 [Open the live app →](https://task-manager-five-virid-60.vercel.app)
 
