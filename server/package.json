@@ -9,7 +9,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "@clerk/backend": "^3.30.0",
+    "@clerk/backend": "^3.41.0",
     "@neondatabase/serverless": "^1.2.1",
     "cors": "^2.8.5",
     "dotenv": "^18.0.10",
